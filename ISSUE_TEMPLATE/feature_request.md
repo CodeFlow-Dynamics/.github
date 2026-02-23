@@ -1,11 +1,3 @@
----
-name: Feature Request
-about: Create a new feature request following the SRS template
-title: '[FEATURE] '
-labels: enhancement, feature-request
-assignees: ''
----
-
 # Software Requirements Specification
 
 ## [Feature Name]
